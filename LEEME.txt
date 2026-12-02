@@ -1,0 +1,16 @@
+EJERCICIO DE VERCEL (practica)
+
+Enunciado:
+Este proyecto PHP no se despliega en Vercel. Corrige el archivo
+vercel.json para que el despliegue funcione y las dos paginas se vean:
+
+  /          pagina de inicio  (api/index.php)
+  /saludo    pagina de saludo  (api/saludo.php)
+
+Pasos sugeridos:
+  1. Valida el JSON:   python3 -m json.tool vercel.json
+  2. Corrige los errores uno por uno y vuelve a validar.
+  3. Despliega (desde GitHub o con la terminal, ver la guia, seccion 5B).
+  4. Comprueba las dos URL en el navegador.
+
+Las respuestas estan en la guia. Intenta primero sin mirarlas.
